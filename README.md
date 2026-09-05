@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://bhavin-2607.github.io/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/bhavinamesara"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:bhavinames26@gmail.com"><img src="https://img.shields.io/badge/Email-38BDF8?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/RHCSA-EE0000?style=for-the-badge&logo=redhat&logoColor=white" />
@@ -24,6 +25,7 @@ I keep production LoRaWAN IoT infrastructure running by day, and chase RF signal
 - 🎓 B.Tech CSE (Cybersecurity), Ganpat University · **RHCSA certified**
 - 🌱 Currently deepening Kubernetes, observability tooling, and offensive RF security research
 - 💬 Ask me about LoRaWAN internals, Linux troubleshooting, or SDR-based signal analysis
+- 🌐 Full background & projects on my [**portfolio site**](https://bhavin-2607.github.io/)
 
 ---
 
