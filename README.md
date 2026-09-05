@@ -68,8 +68,9 @@ I keep production LoRaWAN IoT infrastructure running by day, and chase RF signal
 
 | Project | Description |
 |---|---|
-| [**tacops**](https://github.com/bhavin-2607/tacops) | Self-hosted real-time RF surveillance dashboard on Raspberry Pi 5 — Node.js backend + React frontend unifying multiple RF sensors into one live view |
-| [**CyberThreatMonitor**](https://github.com/bhavin-2607/CyberThreatMonitor) | Security monitoring tooling for threat detection and analysis |
+| [**tacops**](https://github.com/bhavin-2607/tacops) | Self-hosted, real-time RF surveillance platform on Raspberry Pi 5 — RTL-SDR ADS-B tracking, dual ESP32 sensors (WiFi/BLE/nRF24 + CC1101 433MHz), a Pwnagotchi node, a NetHunter field agent, and an XIAO LoRa monitor, all unified with an AI Intel panel powered by the Claude API |
+| [**algo-platform**](https://github.com/bhavin-2607/algo-platform) | Multi-user algorithmic trading platform — FastAPI backend, React/Tailwind frontend, PostgreSQL + Redis, Celery strategy workers, all Dockerized behind nginx with Prometheus/Grafana monitoring and one-command VPS deployment |
+| [**pwnagotchi-plugins**](https://github.com/bhavin-2607/pwnagotchi-plugins) | Custom Pwnagotchi plugins — `MacAddressLogger` streams captured MAC data over configurable MQTT or HTTP |
 | [**vm-cpu-graph**](https://github.com/bhavin-2607/vm-cpu-graph) | Lightweight CPU/performance graphing for VM infrastructure |
 
 ---
