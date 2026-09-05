@@ -74,13 +74,4 @@ I keep production LoRaWAN IoT infrastructure running by day, and chase RF signal
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bhavin-2607&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhavin-2607&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
----
-
 <p align="center"><i>Keeping systems up. Keeping signals honest. ⚙️📡</i></p>
