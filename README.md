@@ -25,7 +25,7 @@ I am driven by a single obsession: **understanding how systems actually work—a
 - 🎓 **Background:** B.Tech in CSE (Cybersecurity) from Ganpat University | **RHCSA Certified**.
 - 🌱 **Learning:** Continuously expanding my expertise in Kubernetes, advanced observability tooling, and offensive RF security research.
 - 💬 **Ask Me About:** LoRaWAN internals, Linux troubleshooting, SDR-based signal analysis, or self-hosting.
-- 🌐 **More Info:** Check out my full background on my [**portfolio site**](https://bhavin-2607.github.io/), or explore my live [**HomeLab**](https://pyregex.dpdns.org) *(subject to my Raspberry Pi's SLA!)*.
+- 🌐 **More Info:** Check out my full background on my [**portfolio site**](https://bhavin-2607.github.io/), or explore my live [**HomeLab Moved to Private Domain**](https://example.com/) *(subject to my Raspberry Pi's SLA!)*.
 
 ---
 
